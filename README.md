@@ -1,6 +1,6 @@
 # Praveeman Ramesh
 
-BSc Environment, Economics and Ecology (University of York). Building skills in Python, statistics and machine learning, applying to Northwestern's MS in Machine Learning and Data Science.
+Building skills in Python, statistics and machine learning, and projects that pique my interest with a level of complexity. Applying to MS in Machine Learning and Data Science.
 
 ## Projects
 - [crude-oil-ml](https://github.com/avidlearner9/crude-oil-ml): analysis of WTI crude oil volatility and market regimes using Python and pandas (in progress)
